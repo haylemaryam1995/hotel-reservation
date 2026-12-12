@@ -1,0 +1,78 @@
+
+header {
+	width:800px;
+	border-radius:50px;
+    background-color: #009DFF;
+    padding: 10px;
+}
+
+header h4 {
+    color: white;
+	font-size:40px;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+
+.form-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+    padding:20px;}
+
+.btn button {
+    padding: 10px 30px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+	width:400px
+}
+
+.btn button:hover {
+    background-color: #0056b3;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color:  #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+cursor: pointer;
+width:400px}
+.image-container {
+    display: flex;
+    gap: 150px;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container img {
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+	border-radius:100px;
+	opacity:0.8;
+	border-color:solid black
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="5">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="project.css">
+<style>
+ body{
+	background-image:url("support.jpg");
+	background-size:cover;
+	background-position:center;
+	background-repeat:no-repeat;
+	background-attachment:fixed}
+p{font-size:30px;color:white}
+summary{font-size:30px;color:white}
+h1{font-size:50px;color:white}
+h2{font-size:40px;color:white}
+form{width:650px;
+  background-color:rgba(234, 242, 248,0.5);
+  color:black;
+  font-style:italic;
+  font-size:30px;
+  border-radius:20px;
+  }
+main {width:fit-content;
+  background-color:rgba(2, 9, 248,0.5);
+  color:white;
+  font-style:bold;
+  font-size:30px;
+  border-radius:20px;
+ 
+  }
+  button{
+      background-color:#009DFF;
+	  border:none;
+	  cursor:pointer;
+	  border-radius:20px;
+	  font-size:25px;
+	  width:fit-content;
+	  height:35px;
+}
+button:hover{
+            background-color: blue;
+            color: yellow;
+	 }
+</style>
+</head>
+<body>
+<header>
+    <h4>HOTEL SUPPORT</h4>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="help.html">Help</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section>
+        <h1>How Can We Help You?</h1>
+        <p>Welcome to our Help Center.
+           Find answers to your questions below.</p>
+    </section>
+
+    <section>
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>How can I book a room?</summary>
+            <p>Visit our booking page, fill in the reservation
+               form and submit your booking request.</p>
+        </details>
+
+        <details>
+            <summary>How can I cancel my booking?</summary>
+            <p>Contact our customer support team to request
+               cancellation of your reservation.</p>
+        </details>
+
+        <details>
+            <summary>What payment methods do you accept?</summary>
+            <p>We accept cash, bank transfers and card payments,
+               subject to hotel policy.</p>
+        </details>
+
+        <details>
+            <summary>What time is check-in and check-out?</summary>
+            <p>Please contact the hotel for the current
+               check-in and check-out times.</p>
+        </details>
+
+        <details>
+            <summary>Can I change my room reservation?</summary>
+            <p>Yes. Contact our support team to request
+               changes to your reservation.</p>
+        </details>
+
+    </section>
+
+    <section>
+        <h2>Contact Support</h2>
+
+        <p>☎ Phone: +251 900 000 000</p>
+        <p>✉ Email: skylight1995@gmail.com</p>
+        <p>📍 Address: Your Hotel Address</p>
+    </section>
+
+    <section>
+        <h2>Send Us Your Question</h2>
+
+        <form action="where to go" method="how to go">
+
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required><br><br>
+
+            <label for="subject">Subject:</label><br>
+            <select id="subject" name="subject">
+                <option>Booking Assistance</option>
+                <option>Payment Problem</option>
+                <option>Room Information</option>
+                <option>Cancellation</option>
+                <option>Other</option>
+            </select><br><br>
+
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message"
+                      rows="5" cols=<40"
+                      placeholder="Write your question here..."
+                      required></textarea><br><br>
+
+            <button type="submit">Send Message</button>
+            <button type="reset">Clear</button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sky Light Hotel. All Rights Reserved.</p>
+</footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
